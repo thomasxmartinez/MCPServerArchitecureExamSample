@@ -4,3 +4,6 @@ env
 CLAUDE.local.md
 .claude/settings.local.json
 .ruff_cache/
+__pycache__/
+audit.log
+secrets/

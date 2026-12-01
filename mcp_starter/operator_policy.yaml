@@ -1,0 +1,14 @@
+allowed_tools:
+- "Read"
+- "Glob"
+- "Grep"
+- "mcp__filesystem__read_file"
+- "mcp__filesystem__list_directory"
+- "mcp__github__list_issues"
+
+forbidden_command_patterns:
+- "rm -rf"
+- "DROP TABLE"
+- "TRUNCATE"
+
+read_only_database_role: true
